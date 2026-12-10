@@ -1,0 +1,8 @@
+{
+  "name": "Concierge Tilcara",
+  "description": "Un asistente virtual experto para huéspedes en Tilcara, Jujuy, potenciado por Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
