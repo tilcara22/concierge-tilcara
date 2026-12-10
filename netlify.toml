@@ -1,0 +1,12 @@
+[build]
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# SPA fallback: any non-API route serves the React app
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
